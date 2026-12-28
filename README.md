@@ -9,10 +9,10 @@
 ## Français
 
 <p align="center">
-  <a href="video/loopack.mp4"><img src="images/apercu.gif" alt="Extrait du jeu : une boucle se referme et les bestioles se tassent en cube" width="300"></a>
+  <img src="images/apercu.webp" alt="La bande-annonce, sans le son : des boucles se referment et les bestioles se tassent en cube" width="300">
 </p>
 
-<p align="center"><a href="video/loopack.mp4">Voir la bande-annonce avec le son (19 s)</a></p>
+<p align="center"><a href="https://github.com/Fabx97/loopack-vitrine/raw/main/video/loopack.mp4">Télécharger la bande-annonce avec le son (19 s, 4 Mo)</a></p>
 
 Loopack est un jeu mobile qui se joue d'un seul doigt, en parties très courtes. Trace une boucle autour des bestioles : la corde se serre, elles se tassent en un cube et filent dans le camion. Plus la boucle est grande, plus elle rapporte. Mais si un hérisson se glisse dedans, tout éclate.
 
@@ -68,7 +68,7 @@ Ce dépôt présente le jeu, il ne contient pas son code. Les images, la vidéo,
 
 Loopack is a one-finger mobile game played in very short rounds. Draw a loop around the critters: the rope tightens, they squeeze into a cube and off they go in the truck. The bigger the loop, the bigger the reward. But if a hedgehog slips in, everything bursts.
 
-**Status:** in testing on Android, not released yet. [Watch the trailer (19 s, in French)](video/loopack.mp4)
+**Status:** in testing on Android, not released yet. [Download the trailer with sound (19 s, 4 MB, in French)](https://github.com/Fabx97/loopack-vitrine/raw/main/video/loopack.mp4)
 
 <table>
   <tr>
